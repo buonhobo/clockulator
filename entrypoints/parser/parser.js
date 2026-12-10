@@ -171,7 +171,7 @@ function peg$parse(input, options) {
   const peg$r1 = /^[ \t\n\r]/;
   const peg$r2 = /^[0-9]/;
   const peg$r3 = /^[smhd]/;
-  const peg$r4 = /^[A-Z0-9]/;
+  const peg$r4 = /^[A-Z0-9!]/;
   const peg$r5 = /^[*\/]/;
 
   const peg$e0 = peg$classExpectation(["+", "-"], false, false, false);
