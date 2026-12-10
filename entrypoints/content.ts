@@ -47,7 +47,8 @@ export default defineContentScript({
 
       const v = tr.children[4].textContent?.trim();
       const [hours, mins] = v.split(":");
-      result[k] = parseInt(hours) * 60 + parseInt(mins) || 0;
+      let sign = hours[0] == "-" ? -1 : +1;
+      result[k] = sign*Math.abs(parseInt(hours)) * 60 + sign*parseInt(mins) || 0;
     }
 
     console.log("sending message:", result);
