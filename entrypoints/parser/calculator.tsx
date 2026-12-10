@@ -6,7 +6,7 @@ export function evaluate(expression: string, options: Record<string, number>) {
     let number = 1;
     let outputs = [];
     for (let line of expression.split("\n").filter((line)=>line.length!=0)) {
-      let expr_name = "EX1" + number;
+      let expr_name = "EX" + number;
       if (line.includes("=")) {
 
         let split = line.split("=")
