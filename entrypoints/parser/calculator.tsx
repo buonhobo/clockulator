@@ -10,7 +10,7 @@ export function evaluate(expression: string, options: Record<string, number>) {
       if (line.includes("=")) {
 
         let split = line.split("=")
-        expr_name = split[0].trim();
+        expr_name = split[0].trim().toUpperCase();
         line = split[1].trim()
       } else {      number++;}
       let result = parse(line, options);
