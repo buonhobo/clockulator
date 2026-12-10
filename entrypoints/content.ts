@@ -33,11 +33,13 @@ export default defineContentScript({
       if (k == "T004") {
         let saldo = result["T002"] - result["T003"];
         let ore = 0;
+        let sign = saldo >= 0 ? "" : "-";
+        saldo = Math.abs(saldo);
         if (saldo >= 60) {
           ore = Math.floor(saldo / 60);
           saldo = saldo % 60;
         }
-        tr.children[4].textContent =
+        tr.children[4].textContent =sign+
           ore.toString().padStart(2, "0") +
           ":" +
           saldo.toString().padStart(2, "0");
