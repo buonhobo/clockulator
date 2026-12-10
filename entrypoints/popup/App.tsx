@@ -20,7 +20,7 @@ function App() {
 
   return (
     <>
-      <h1>Clockulator</h1>
+      <h2 style="text-align:center">Clockulator</h2>
       <textarea
         on:input={(event) => setExpr(event.target.value)}
         placeholder="Insert your expression here"
